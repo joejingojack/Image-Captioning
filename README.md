@@ -1,1 +1,1 @@
-# Image-Captioning
+# Give Meaningful Names to Your Photos with IMG Captioning AI
